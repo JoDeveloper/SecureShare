@@ -1,5 +1,12 @@
 # jodeveloper/secure-share
 
+[![Latest stable release](https://img.shields.io/packagist/v/jodeveloper/secure-share?label=release&logo=packagist&logoColor=white&color=2563eb)](https://packagist.org/packages/jodeveloper/secure-share)
+[![Total downloads](https://img.shields.io/packagist/dt/jodeveloper/secure-share?color=0f766e)](https://packagist.org/packages/jodeveloper/secure-share/stats)
+[![PHP requirement](https://img.shields.io/packagist/dependency-v/jodeveloper/secure-share/php?label=PHP&logo=php&logoColor=white&color=777bb4)](#requirements)
+[![Laravel compatibility](https://img.shields.io/packagist/dependency-v/jodeveloper/secure-share/illuminate%2Fsupport?label=Laravel&logo=laravel&logoColor=white&color=ff2d20)](#requirements)
+[![Filament compatibility](https://img.shields.io/packagist/dependency-v/jodeveloper/secure-share/filament%2Ffilament?label=Filament&color=d97706)](#requirements)
+[![License](https://img.shields.io/packagist/l/jodeveloper/secure-share?color=15803d)](#license)
+
 Passcode-encrypted secret + attachment sharing for Laravel + Filament.
 
 Any host app installs the package, runs the migration, registers the Filament
