@@ -9,7 +9,7 @@ Media Library disk (OSS, S3, local) the host already has configured.
 ## Requirements
 
 - PHP 8.3+ with `ext-sodium`
-- Laravel 11.28+ / 12
+- Laravel 11.28+, 12.x, or 13.x
 - Filament v5 (panel)
 - `spatie/laravel-medialibrary` v11, already installed **and migrated** in the
   host app (this package never touches the `media` table's schema — it only
